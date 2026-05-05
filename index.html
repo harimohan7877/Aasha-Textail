@@ -1,30 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aasha Textile - Customer Satisfaction is Our Goal</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="hero.css">
-    <link rel="stylesheet" href="header.css">
-    <link rel="stylesheet" href="ladies.css">
-    <link rel="stylesheet" href="channel.css">
-    <link rel="stylesheet" href="touch.css">
-    <link rel="stylesheet" href="about_us.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurevia Living | Premium Furniture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header id="header"></header>
-    <main>
-        <section id="hero"></section>
-        <section id="ladies-items"></section>
-        <section id="youtube-channel"></section>
-        <section id="about-us"></section>
-        <section id="contact"></section>
-    </main>
-    <footer id="footer"></footer>
+  <header class="header sticky">
+    <a class="logo" href="index.html">Aurevia Living</a>
+    <input class="search" type="search" placeholder="Search furniture, decor, and collections" />
+    <nav>
+      <a href="products.html">Shop</a>
+      <a href="cart.html">Cart <span class="badge">2</span></a>
+      <a href="checkout.html">Account</a>
+    </nav>
+  </header>
 
-    <script src="script.js"></script>
+  <section class="hero">
+    <div class="slide active"><h1>Luxury Furniture, Business-Class Finish</h1><p>Curated spaces for modern homes and executive interiors.</p><a href="products.html" class="btn">Shop Now</a></div>
+    <div class="slide"><h1>Seasonal Collection Sale</h1><p>Up to 35% off on premium sofas, beds, and lounge chairs.</p><a href="products.html" class="btn">Explore Deals</a></div>
+    <div class="slide"><h1>New Arrivals 2026</h1><p>Limited designs inspired by Scandinavian and Italian studios.</p><a href="products.html" class="btn">View Collection</a></div>
+  </section>
+
+  <section class="section">
+    <h2>Top Categories</h2>
+    <div class="grid categories">
+      <a class="card" href="products.html">Sofas</a><a class="card" href="products.html">Beds</a><a class="card" href="products.html">Dining</a><a class="card" href="products.html">Storage</a><a class="card" href="products.html">Decor</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Featured Products</h2>
+    <div class="grid products">
+      <article class="card product"><img src="ba.jpg" alt="Velvet sofa"><h3>Nordic Velvet Sofa</h3><p class="meta">Aurevia Studio</p><p>★★★★☆ (128 reviews)</p><p><span class="old">₹89,999</span> <span class="price">₹59,999</span> <span class="off">33% OFF</span></p><button class="btn">Add to Cart</button></article>
+      <article class="card product"><img src="logo4.jpeg" alt="King bed"><h3>Walnut King Bed</h3><p class="meta">LuxeCraft</p><p>★★★★☆ (94 reviews)</p><p><span class="old">₹74,999</span> <span class="price">₹49,999</span> <span class="off">33% OFF</span></p><button class="btn">Add to Cart</button></article>
+      <article class="card product"><img src="IMG-20250131-WA0015.jpg" alt="Dining set"><h3>Signature Dining Set</h3><p class="meta">Verde Atelier</p><p>★★★★★ (212 reviews)</p><p><span class="old">₹1,09,999</span> <span class="price">₹79,999</span> <span class="off">27% OFF</span></p><button class="btn">Add to Cart</button></article>
+    </div>
+  </section>
+
+  <section class="section trust"><div>Free Delivery Above ₹999</div><div>30-Day Returns</div><div>EMI Available</div><div>Assembly Service</div></section>
+
+  <section class="section newsletter"><h2>Join Our Newsletter</h2><div><input type="email" placeholder="Enter your email" /><button class="btn">Subscribe</button></div></section>
+
+  <footer class="footer"><a href="#">About</a><a href="#">Contact</a><a href="#">FAQ</a><a href="#">Returns</a><p>© 2026 Aurevia Living. All rights reserved.</p></footer>
+  <script src="script.js"></script>
 </body>
 </html>
-
